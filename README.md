@@ -38,4 +38,4 @@ Elizalde and Lin introduced the permutation version and proposed the rotation re
 - [Elizalde and Lin, *Penney's game for permutations*](https://dmtcs.episciences.org/en/articles/16361)
 - [Choudhury, *The Rotation Strategy Wins Penney's Game for Permutations*](https://arxiv.org/abs/2611.28063)
 
-The manuscript was first developed in the companion [mathematical notes repository](https://github.com/puzi12138/math-notes-e-and-grid-snakes).
+More topics and results are listed in the [mathematics research catalog](https://github.com/puzi12138/math-research).

@@ -41,4 +41,4 @@ Elizalde 与 Lin 提出了排列版游戏及旋转应对。Choudhury 证明旋�
 - [Elizalde 与 Lin，*Penney's game for permutations*](https://dmtcs.episciences.org/en/articles/16361)
 - [Choudhury，*The Rotation Strategy Wins Penney's Game for Permutations*](https://arxiv.org/abs/2611.28063)
 
-正文最初整理于[数学笔记总仓库](https://github.com/puzi12138/math-notes-e-and-grid-snakes)。
+更多课题与成果见[数学研究目录](https://github.com/puzi12138/math-research/blob/main/README.zh-CN.md)。
